@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aether Service</string>
+    <string name="tile_bypass_name">Bypass</string>
+    <string name="tile_bypass_active">Direct AC</string>
+    <string name="tile_bypass_inactive">Off</string>
+    
+    <string name="tile_profile_name">Profile</string>
+    <string name="tile_profile_balanced">Balanced</string>
+    <string name="tile_profile_gaming">Turbo</string>
+    <string name="tile_profile_battery">Battery</string>
+    
+    <string name="tile_fps_name">FPS</string>
+    <string name="tile_fps_running">Active</string>
+    <string name="tile_fps_stopped">Off</string>
+    
+    <string name="tile_dcdim_name">Anti-Flicker</string>
+    <string name="tile_dcdim_active">Active (Color Lock)</string>
+    <string name="tile_dcdim_inactive">Off</string>
+
+    <string name="tile_hbm_name">HBM</string>
+    <string name="tile_hbm_active">1100 Nits</string>
+    <string name="tile_hbm_inactive">Off</string>
+
+    <string name="tile_aod_name">AOD Dim</string>
+    <string name="tile_aod_active">Night (10%)</string>
+    <string name="tile_aod_inactive">Balanced (25%)</string>
+
+    <string name="tile_night_name">Night Mode</string>
+    <string name="tile_night_active">Warm 3400K</string>
+    <string name="tile_night_inactive">Off</string>
+
+    <string name="tile_ram_name">RAM</string>
+    <string name="tile_ram_idle">Clean</string>
+    <string name="tile_ram_cleaned">Done</string>
+
+    <string name="tile_audio_name">HD Audio</string>
+    <string name="tile_audio_active">192kHz</string>
+    <string name="tile_audio_inactive">Off</string>
+
+    <string name="tile_usb_shield_name">USB Shield</string>
+    <string name="tile_usb_shield_active">Charge Only</string>
+    <string name="tile_usb_shield_inactive">Data Allowed</string>
+
+    <string name="tile_pending">…</string>
+    <string name="tile_failed">Failed</string>
+    <string name="tile_aether_required">AETHER Kernel required</string>
+    <string name="toast_aether_required">AETHER Kernel required — tile disabled</string>
+</resources>
+
